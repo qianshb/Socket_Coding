@@ -1,0 +1,50 @@
+=== Client Log ===
+[2026-06-10 14:52:30.497] [CLIENT] Parameters: server=172.17.180.200:9123, Lmin=50, Lmax=100, chunk_seed=42
+[2026-06-10 14:52:30.500] [CLIENT] File size: 627 bytes
+[2026-06-10 14:52:30.500] [CLIENT] Chunks: [90, 57, 51, 97, 67, 65, 64, 58, 78] N=9
+[2026-06-10 14:52:30.504] [CLIENT] Connected
+[2026-06-10 14:52:30.504] [CLIENT] Sent Init: N=9
+[2026-06-10 14:52:29.553] [SERVER] New connection from 172.17.176.1:61277
+[2026-06-10 14:52:29.555] [SERVER] Received Initialization from 172.17.176.1:61277: N=9
+[2026-06-10 14:52:30.508] [CLIENT] Got agree
+[2026-06-10 14:52:30.509] [CLIENT] Sent req #1 len=90
+[2026-06-10 14:52:29.557] [SERVER] Sent agree to 172.17.176.1:61277
+[2026-06-10 14:52:29.559] [SERVER] Rcvd reverseReq #1 from 172.17.176.1:61277: len=90
+[2026-06-10 14:52:30.512] [CLIENT] Got ans #1 len=90
+[2026-06-10 14:52:30.512] [CLIENT] Sent req #2 len=57
+[2026-06-10 14:52:29.561] [SERVER] Sent reverseAns #1 to 172.17.176.1:61277: len=90
+[2026-06-10 14:52:29.563] [SERVER] Rcvd reverseReq #2 from 172.17.176.1:61277: len=57
+[2026-06-10 14:52:30.516] [CLIENT] Got ans #2 len=57
+[2026-06-10 14:52:29.566] [SERVER] Sent reverseAns #2 to 172.17.176.1:61277: len=57
+[2026-06-10 14:52:30.517] [CLIENT] Sent req #3 len=51
+[2026-06-10 14:52:29.568] [SERVER] Rcvd reverseReq #3 from 172.17.176.1:61277: len=51
+[2026-06-10 14:52:30.519] [CLIENT] Got ans #3 len=51
+[2026-06-10 14:52:30.521] [CLIENT] Sent req #4 len=97
+[2026-06-10 14:52:29.570] [SERVER] Sent reverseAns #3 to 172.17.176.1:61277: len=51
+[2026-06-10 14:52:29.572] [SERVER] Rcvd reverseReq #4 from 172.17.176.1:61277: len=97
+[2026-06-10 14:52:30.524] [CLIENT] Got ans #4 len=97
+[2026-06-10 14:52:29.574] [SERVER] Sent reverseAns #4 to 172.17.176.1:61277: len=97
+[2026-06-10 14:52:30.525] [CLIENT] Sent req #5 len=67
+[2026-06-10 14:52:29.576] [SERVER] Rcvd reverseReq #5 from 172.17.176.1:61277: len=67
+[2026-06-10 14:52:30.528] [CLIENT] Got ans #5 len=67
+[2026-06-10 14:52:30.528] [CLIENT] Sent req #6 len=65
+[2026-06-10 14:52:29.578] [SERVER] Sent reverseAns #5 to 172.17.176.1:61277: len=67
+[2026-06-10 14:52:29.581] [SERVER] Rcvd reverseReq #6 from 172.17.176.1:61277: len=65
+[2026-06-10 14:52:30.532] [CLIENT] Got ans #6 len=65
+[2026-06-10 14:52:30.533] [CLIENT] Sent req #7 len=64
+[2026-06-10 14:52:29.583] [SERVER] Sent reverseAns #6 to 172.17.176.1:61277: len=65
+[2026-06-10 14:52:29.586] [SERVER] Rcvd reverseReq #7 from 172.17.176.1:61277: len=64
+[2026-06-10 14:52:30.537] [CLIENT] Got ans #7 len=64
+[2026-06-10 14:52:30.537] [CLIENT] Sent req #8 len=58
+[2026-06-10 14:52:29.588] [SERVER] Sent reverseAns #7 to 172.17.176.1:61277: len=64
+[2026-06-10 14:52:29.590] [SERVER] Rcvd reverseReq #8 from 172.17.176.1:61277: len=58
+[2026-06-10 14:52:30.541] [CLIENT] Got ans #8 len=58
+[2026-06-10 14:52:29.593] [SERVER] Sent reverseAns #8 to 172.17.176.1:61277: len=58
+[2026-06-10 14:52:30.542] [CLIENT] Sent req #9 len=78
+[2026-06-10 14:52:29.595] [SERVER] Rcvd reverseReq #9 from 172.17.176.1:61277: len=78
+[2026-06-10 14:52:30.545] [CLIENT] Got ans #9 len=78
+[2026-06-10 14:52:29.598] [SERVER] Sent reverseAns #9 to 172.17.176.1:61277: len=78
+[2026-06-10 14:52:30.550] [CLIENT] Output: reversed_output.txt 627 bytes
+[2026-06-10 14:52:30.551] [CLIENT] Closed
+[2026-06-10 14:52:29.604] [SERVER] Client 172.17.176.1:61277 disconnected
+[2026-06-10 14:52:29.607] [SERVER] Connection closed: 172.17.176.1:61277

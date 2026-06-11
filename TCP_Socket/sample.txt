@@ -1,0 +1,7 @@
+The quick brown fox jumps over the lazy dog
+A gentle breeze whispered through the ancient oak trees as golden sunlight filtered through the leaves
+Computer networks connect devices around the world enabling global communication and data exchange
+TCP provides reliable ordered and error checked delivery of a stream of bytes between applications
+Programming is the art of telling another human being what one wants the computer to do
+The Internet has revolutionized the way people work learn and interact with each other
+Data packets travel through routers switches and various network infrastructure to reach their destination
